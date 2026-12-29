@@ -48,4 +48,4 @@ jobs:
     # 固定したままだと上流の修正が届かなくなるので、digest の追随は Renovate の
     # 共有プリセット (helpers:pinGitHubActionDigests) に任せる。固定と追随は
     # セットで、片方だけにはしない。
-    uses: tamura09/pr-review/.github/workflows/pr-review.yml@90082c442e8e6aa13086b0ecf9bee48873525f20 # v1
+    uses: tamura09/pr-review/.github/workflows/pr-review.yml@f3ba82cee7d1c11053ddbd6a1ca6eeb5bc72a8dc # v1
